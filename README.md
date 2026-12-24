@@ -34,17 +34,17 @@
 # 🤝 Let's Connect
 
 <p align="left">
-  <a href="mailto:abdelhamid.eltwab2004@gmail.com">
-    <img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/>
+  <a href="mailto:abdelhamid.eltwab2004@gmail.com" style="text-decoration: none;">
+    <img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email" style="display: block;"/>
   </a>
-  <a href="https://www.linkedin.com/in/abdelhamid-eltwab/">
-    <img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/abdelhamid-eltwab/" style="text-decoration: none;">
+    <img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn" style="display: block;"/>
   </a>
-  <a href="https://github.com/abdelhamideltwab04">
-    <img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/>
+  <a href="https://github.com/abdelhamideltwab04" style="text-decoration: none;">
+    <img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub" style="display: block;"/>
   </a>
-  <a href="https://discord.com/users/1438910278510186547">
-    <img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/>
+  <a href="https://discord.com/users/1438910278510186547" style="text-decoration: none;">
+    <img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord" style="display: block;"/>
   </a>
 </p>
 
