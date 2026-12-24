@@ -1,30 +1,80 @@
-# 💫 About Me:
-🎓 Computer Science Student<br><br>📱 Learning Kotlin & Jetpack Compose<br>🚀 Building Android apps and improving my development skills<br>🧩 Interested in Competitive Programming & Problem Solving<br>🌱 Currently studying Android Development Fundamentals and Data Structures & Algorithms
 
+<div align="center">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/abdelhamid.eltwab) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abdelhamid-eltwab) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdelhamid.eltwab2004@gmail.com) 
+# Hi 👋, I'm Abdelhamid
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=abdelhamideltwab04&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=abdelhamideltwab04&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdelhamideltwab04&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=42C99A&center=true&vCenter=true&width=650&lines=Native+Android+Developer;UI%2FUX+Designer;Computer+Science+Student" alt="Typing SVG"/>
+</a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=abdelhamideltwab04&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
+<img src="https://komarev.com/ghpvc/?username=abdelhamideltwab04&label=PROFILE+VIEWS&color=42C99A&style=flat-square" alt="Profile Views"/>
+
+</div>
+
+---
+
+# 💫 About Me
+
+🎓 **Computer Science Student**
+
+📱 **Native Android Developer**
+
+🎨 **UI/UX Designer**
+
+🚀 Building Android apps and improving my development skills
+
+🧩 Interested in Competitive Programming & Problem Solving
+
+🌱 Continuously learning and improving my skills in Android Development and UI/UX Design
+
+---
+
+# 🤝 Let's Connect
+
+<p align="left">
+  <a href=""><img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/></a>
+  <a href=""><img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/></a>
+  <a href=""><img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/></a>
+  <a href=""><img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/></a>
+</p>
+
+---
+
+# 🛠️ Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,dart,kotlin,latex,firebase,flutter,figma,git,github&perline=5" alt="Tools & Technologies" />
+</p>
+
+---
+
+# 📊 GitHub Stats
+
+![](https://github-readme-stats.shion.dev/api?username=abdelhamideltwab04&theme=transparent&bg_color=101A22&title_color=42C99A&text_color=B8C7CD&icon_color=75B9C8&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=abdelhamideltwab04&theme=transparent&background=101A22&ring=42C99A&fire=D5B779&currStreakLabel=42C99A&sideLabels=B8C7CD&dates=75B9C8&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdelhamideltwab04&theme=transparent&bg_color=101A22&title_color=42C99A&text_color=B8C7CD&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+---
+
+# 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=abdelhamideltwab04&theme=darkhub&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+# ✍️ Random Dev Quote
+
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
-### 🔝 Top Contributed Repo
+---
+
+# 🔝 Top Contributed Repo
+
 ![](https://github-contributor-stats.vercel.app/api?username=abdelhamideltwab04&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=abdelhamideltwab04&icon=0&color=2EBF65)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## 🐍 Contribution Graph
 
@@ -48,3 +98,11 @@
 </div>
 
 ---
+
+<div align="center">
+
+**Thanks for visiting my profile! 💚**
+
+</div>
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
