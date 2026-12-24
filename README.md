@@ -33,10 +33,10 @@
 # 🤝 Let's Connect
 
 <p align="left">
-  <a href="mailto:abdelhamid.eltwab2004@gmail.com"><img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/abdelhamid-eltwab/"><img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/></a>
-  <a href="https://github.com/abdelhamideltwab04"><img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/></a>
-  <a href="https://discord.com/users/1438910278510186547"><img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/></a>
+  <a href="mailto:"><img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in//"><img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/></a>
+  <a href="https://github.com/"><img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/></a>
+  <a href="https://discord.com/users/"><img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/></a>
 </p>
 
 ---
