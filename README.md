@@ -34,18 +34,10 @@
 # 🤝 Let's Connect
 
 <p align="left">
-  <a href="mailto:abdelhamid.ramadan.04@gmail.com?subject=Portfolio%20Contact&body=Hello%20Abdelhamid%20Eltwab,">
-    <img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/>
-  </a>
-  <a href="">
-    <img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/>
-  </a>
-  <a href="">
-    <img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/>
-  </a>
-  <a href="">
-    <img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/>
-  </a>
+  <a href="mailto:abdelhamid@example.com?subject=Portfolio%20Contact&body=Hello%20Abdelhamid%20Eltwab,"><img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/your-username/"><img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/></a>
+  <a href="https://github.com/your-username"><img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/></a>
+  <a href="https://discord.com/users/123456789012345678"><img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/></a>
 </p>
 
 ---
