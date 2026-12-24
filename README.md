@@ -34,23 +34,10 @@
 # 🤝 Let's Connect
 
 <p align="left">
-
-<a href="mailto:YOUR_EMAIL@gmail.com" target="_blank">
-  <img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank">
-  <img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/>
-</a>
-
-<a href="https://github.com/abdelhamideltwab04" target="_blank">
-  <img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/>
-</a>
-
-<a href="https://discord.com/users/YOUR_DISCORD_ID" target="_blank">
-  <img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/>
-</a>
-
+  <a href="https://mail.google.com/" target="_blank"><img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/></a>
+  <a href="https://www.linkedin.com/" target="_blank"><img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/></a>
+  <a href="https://github.com/abdelhamideltwab04" target="_blank"><img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/></a>
+  <a href="https://discord.com/app" target="_blank"><img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/></a>
 </p>
 
 ---
@@ -58,43 +45,7 @@
 # 🛠️ Tools & Technologies
 
 <p align="left">
-
-<a href="https://isocpp.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="55"/>
-</a>
-
-<a href="https://dart.dev/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=dart" alt="Dart" width="55"/>
-</a>
-
-<a href="https://kotlinlang.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" width="55"/>
-</a>
-
-<a href="https://www.latex-project.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=latex" alt="LaTeX" width="55"/>
-</a>
-
-<a href="https://firebase.google.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" width="55"/>
-</a>
-
-<a href="https://flutter.dev/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="55"/>
-</a>
-
-<a href="https://www.figma.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="55"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="55"/>
-</a>
-
-<a href="https://github.com/abdelhamideltwab04" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="55"/>
-</a>
-
+  <img src="https://skillicons.dev/icons?i=cpp,dart,kotlin,latex,firebase,flutter,figma,git,github&perline=5" alt="Tools & Technologies" />
 </p>
 
 ---
@@ -102,9 +53,7 @@
 # 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=abdelhamideltwab04&theme=transparent&bg_color=101A22&title_color=42C99A&text_color=B8C7CD&icon_color=75B9C8&hide_border=true&include_all_commits=false&count_private=false)<br/>
-
 ![](https://streak-stats.demolab.com/?user=abdelhamideltwab04&theme=transparent&background=101A22&ring=42C99A&fire=D5B779&currStreakLabel=42C99A&sideLabels=B8C7CD&dates=75B9C8&hide_border=true)<br/>
-
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdelhamideltwab04&theme=transparent&bg_color=101A22&title_color=42C99A&text_color=B8C7CD&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 ---
