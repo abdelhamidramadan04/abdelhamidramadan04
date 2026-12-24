@@ -34,10 +34,10 @@
 # 🤝 Let's Connect
 
 <p align="left">
-  [![Email](https://img.icons8.com/color/96/gmail-new.png)](mailto:abdelhamid.eltwab2004@gmail.com)
-  [![LinkedIn](https://img.icons8.com/color/96/linkedin.png)](https://www.linkedin.com/in/abdelhamid-eltwab/)
-  [![GitHub](https://img.icons8.com/fluency/96/github.png)](https://github.com/abdelhamideltwab04)
-  [![Discord](https://img.icons8.com/color/96/discord-logo.png)](https://discord.com/users/1438910278510186547)
+  <a href=""><img src="https://img.icons8.com/color/96/gmail-new.png" width="55" height="55" alt="Email"/></a>
+  <a href=""><img src="https://img.icons8.com/color/96/linkedin.png" width="55" height="55" alt="LinkedIn"/></a>
+  <a href=""><img src="https://img.icons8.com/fluency/96/github.png" width="55" height="55" alt="GitHub"/></a>
+  <a href=""><img src="https://img.icons8.com/color/96/discord-logo.png" width="55" height="55" alt="Discord"/></a>
 </p>
 
 ---
@@ -45,16 +45,7 @@
 # 🛠️ Tools & Technologies
 
 <p align="left">
-  <a href="https://isocpp.org/" target="_blank"><img src="https://skillicons.dev/icons?i=cpp" alt="C++"/></a>
-  <a href="https://dart.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=dart" alt="Dart"/></a>
-  <a href="https://kotlinlang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin"/></a>
-  <a href="https://www.latex-project.org/" target="_blank"><img src="https://skillicons.dev/icons?i=latex" alt="LaTeX"/></a>
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase"/></a>
-  <br/>
-  <a href="https://flutter.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=flutter" alt="Flutter"/></a>
-  <a href="https://www.figma.com/" target="_blank"><img src="https://skillicons.dev/icons?i=figma" alt="Figma"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" alt="Git"/></a>
-  <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+  <img src="https://skillicons.dev/icons?i=cpp,dart,kotlin,latex,firebase,flutter,figma,git,github&perline=5" alt="Tools & Technologies" />
 </p>
 
 ---
